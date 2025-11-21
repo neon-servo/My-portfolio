@@ -799,6 +799,10 @@ section .title::after {
     width: 50%;
 }
 
+.skills-content .right .sql::before {
+    width: 85%;
+}
+
 /* projects section styling */
 .teams .title::after {
     content: "Projects Done";
