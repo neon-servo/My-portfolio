@@ -33,26 +33,7 @@ $(document).ready(function () {
     $(".menu-btn i").toggleClass("active");
   });
 
-  // typing text animation script
-  var typed = new Typed(".typing", {
-    strings: ["Robotics Engineer", "Programer", "Freelancer"],
-    typeSpeed: 100,
-    backSpeed: 60,
-    loop: true,
-  });
-
-  var typed = new Typed(".typing-2", {
-    strings: [
-      "Robotics Engineer",
-      "programer",
-      "Freelancer",
-    ],
-    typeSpeed: 100,
-    backSpeed: 60,
-    loop: true,
-  });
-
-  var typed = new Typed(".typing-3", {
+  new Typed(".typing-3", {
     strings: ["Connect with me on"],
     typeSpeed: 100,
     backSpeed: 60,

@@ -4,9 +4,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>Ronald portfolio</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
-  <link rel="shortcut icon" href="Images/ReoTech.png" type="image/x-icon">
+  <meta name="description"
+    content="Portfolio of Ronald Etim Okuk, a mechatronics engineering student and software developer focused on embedded systems, robotics, C/C++, Python, and ROS 2.">
+  <title>Ronald Etim Okuk | Embedded Systems &amp; Robotics</title>
+  <link href="Style.css" rel="stylesheet" type="text/css" />
+  <link rel="icon" href="Images/robotics-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
   <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"></script>
@@ -26,8 +28,8 @@
       <ul class="menu">
         <li><a href="#home" class="menu-btn">Home</a></li>
         <li><a href="#about" class="menu-btn">About</a></li>
-        <li><a href="#projects" class="menu-btn">Projects</a></li>
         <li><a href="#skills" class="menu-btn">Skills</a></li>
+        <li><a href="#projects" class="menu-btn">Projects</a></li>
         <li><a href="#contact" class="menu-btn">Contact</a></li>
       </ul>
       <div class="menu-btn">
@@ -40,16 +42,21 @@
   <section class="home" id="home">
     <div class="max-width">
       <div class="home-content">
-        <div class="text-1">Hello, my name is</div>
-        <div class="text-2" style="color: rgb(255, 255, 255);">Ronald Etim Okuk</div>
-        <div class="text-3">And I'm a <span class="typing"></span></div>
-        <div class="classbox">
-          <p>
-            I would very much love to work <span
-              style="display: flex; align-self: center; justify-self: center;">@</span> <br>
-            <img src="Images/NvidiaLogo.png" alt="NvidiaLogo" width="250px" height="60px"
-              style="display: flex; align-self: center; justify-self: center;">
-          </p>
+        <p class="text-1">Mechatronics Engineering student</p>
+        <h1 class="text-2">Ronald Etim Okuk</h1>
+        <p class="text-3">Embedded systems <span>&amp;</span> robotics</p>
+        <p class="hero-summary">
+          I build with C/C++ and Python, exploring firmware, robotics simulation,
+          runtime profiling, and telemetry.
+        </p>
+        <ul class="hero-focus" aria-label="Areas of focus">
+          <li>Embedded firmware</li>
+          <li>Robotics</li>
+          <li>Simulation &amp; profiling</li>
+        </ul>
+        <div class="hero-actions">
+          <a href="#projects">Explore my work</a>
+          <a href="#contact">Get in touch</a>
         </div>
       </div>
     </div>
@@ -61,97 +68,80 @@
       <h2 class="title">About me</h2>
       <div class="about-content">
         <div class="column left">
-          <img src="Images/Reodesu_pic.jpg" alt="img">
+          <img src="Images/Reodesu_pic.jpg" alt="Portrait of Ronald Etim Okuk">
         </div>
         <div class="column right">
-          <div class="text">I'm Ronald Etim Okuk and I'm a <span class="typing-2"></span></div>
           <p>
-            I'm Ronald, a former web and mobile developer from Nigeria
-            who is currently chasing his dream as a Robotics
-            software Engineer. I wish to work at Nvidia as a Sim2Real
-            or a Humanoid Robotics Engineer. I am knowledgeable in 
-            Python and C++. I love exploring new programming challenges,
-            and has a passion for helping people during disasters
-            Fun Fact🥳: I script Roblox games for fun
+            I am a Mechatronics Engineering student and software developer transitioning
+            from web and mobile development into C/C++, embedded systems, and robotics.
+            I have experience building simulation tools, runtime profilers, state trackers,
+            and microcontroller firmware with C++ and Python. My current focus includes
+            MISRA C/C++ standards and ROS 2.
           </p>
+          <a href="https://github.com/neon-servo" target="_blank" rel="noopener noreferrer">
+            View my GitHub
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- services section start -->
-  <section class="services" id="services">
-    <div class="container">
-      <!-- skills section start -->
-      <section class="skills" id="skills">
-        <div class="max-width">
-          <h2 class="title">My skills</h2>
-          <div class="skills-content">
-            <div class="column left">
-              <div class="text">My creative skills & experiences.</div>
-              <p>
-                I build modern robots using Nvidia Isaac Sim for simulating
-                the robot and it's environment and Nvidia Isaac Lab for proper
-                training of the AI that powers the brain of the robot and ROS2.
-              </p>
-
-              <br>
-
-              <p>
-                <b>
-                  The previous repositories is proof that I was once a web
-                  and mobile app developer. I will not put any of these in this
-                  portfolio as it is tailored towards AI and Robotics
-                  If you wish to check my web and mobile projects, you
-                  are most welcome to check my github profile below.
-                </b>
-              </p>
-              <a href="https://github.com/TheQuantumDev" id="link" target="_blank">
-                Github
-              </a>
-            </div>
-            <div class="column right">
-              <div class="bars">
-                <div class="info">
-                  <span>C++</span>
-                  <span>80%</span>
-                </div>
-                <div class="line cpp"></div><br>
-                <div class="bars">
-                  <div class="info">
-                    <span>Python</span>
-                    <span>95%</span>
-                  </div>
-                  <div class="line py"></div>
-                </div>
-                <div class="bars">
-                  <div class="info">
-                    <span>Machine learning</span>
-                    <span>20%</span>
-                  </div>
-                  <div class="line ml"></div>
-                </div>
-                <div class="bars">
-                  <div class="info">
-                    <span>Data Structures and Algorithms(DSA)</span>
-                    <span>50%</span>
-                  </div>
-                  <div class="line dsa"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+  <section class="skills" id="skills">
+    <div class="max-width">
+      <h2 class="title">Technical Skills</h2>
+      <div class="skills-content">
+        <article class="skill-group">
+          <h3>Languages</h3>
+          <ul class="skill-tags">
+            <li>C</li>
+            <li>C++</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <h3>Embedded &amp; Robotics</h3>
+          <ul class="skill-tags">
+            <li>Arduino</li>
+            <li>ROS 2</li>
+            <li>MISRA C/C++</li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <h3>Tools</h3>
+          <ul class="skill-tags">
+            <li>Linux</li>
+            <li>Git</li>
+            <li>Wokwi</li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <h3>Core Focus</h3>
+          <ul class="skill-tags">
+            <li>Execution profiling</li>
+            <li>Robotics simulation</li>
+            <li>Telemetry pipelines</li>
+            <li>Hardware I/O</li>
+          </ul>
+        </article>
+      </div>
     </div>
   </section>
 
   <!-- projects section start -->
   <section class="projects" id="projects">
-    <p class="title"></p>
-
-    <!-- Videos of works cuz robots ain't web -->
-    
-
+    <div class="max-width">
+      <h2 class="title">Projects</h2>
+      <article class="project-card">
+        <h3>Arduino firmware | Wokwi simulation</h3>
+        <p>Days 1–3 of learning Arduino in the Wokwi simulator.</p>
+        <video class="project-video" controls preload="metadata" playsinline
+          aria-label="Arduino learning project in the Wokwi simulator">
+          <source src="Day%201-3%20of%20%20arduino.mp4" type="video/mp4">
+          Your browser does not support HTML video.
+        </video>
+      </article>
+    </div>
   </section>
 
   <!-- contact section start -->
@@ -162,11 +152,10 @@
         <div class="column left">
           <div class="text">Get in Touch</div>
           <p>
-            If you are interested in working together?
-            Click the below social media links and I will
-            get back to you as soon as I can.
-            Please allow a couple days for me to respond.
+            Interested in embedded software, robotics, simulation, or profiling?
+            I would be glad to hear from you.
           </p>
+          <a class="contact-link" href="mailto:ronaldokuk462@gmail.com">ronaldokuk462@gmail.com</a>
         </div>
       </div>
     </div>
@@ -183,42 +172,27 @@
     <h2><span class="typing-3"></span></h2>
     <ul id="media">
       <!-- Discord  -->
-      <li style="--clr:rgb(32, 3, 255);">
+      <li style="--clr:var(--color-accent); --bg:var(--color-panel);">
         <a href="https://discord.com/users/1358376966113460417" target="_blank"><i class="fa-brands fa-discord"></i></a>
       </li>
       <!-- Gmail -->
-      <li style="--clr:#D44638;">
+      <li style="--clr:var(--color-accent-secondary); --bg:var(--color-panel);">
         <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ronaldokuk462@gmail.com" target="_blank">
           <i class="fa-solid fa-envelope"></i>
         </a>
       </li>
       <!-- X -->
-      <li style="--clr:#000000;">
-        <a href="https://x.com/OkukRonald35390" target="_blank">
+      <li style="--clr:var(--color-accent); --bg:var(--color-panel);">
+        <a href="https://x.com/neon_servo" target="_blank">
           <i class="fa-solid fa-x"></i>
         </a>
       </li>
     </ul>
 
-    <p>&copy; 2026 <a href="#">Ronald</a> | All Rights Reserved|</p>
   </footer>
-  </div>
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-  <script src="script.js"></script>
-  <!-- scroll bar js  -->
-  <script type="text/javascript">
-    var progressbar = document.getElementById("progressbar")
-    var percent = document.getElementById("percent")
-
-    var totalHeight = document.body.scrollHeight - window.innerHeight;
-    window.onscroll = function () {
-      var progress = (window.pageYOffset / totalHeight) * 100;
-      progressbar.style.height = progress + "%";
-      percent.innerHTML = "Page Scrolled " + Math.round(progress) + "%"
-    }
-
-  </script>
+  <script src="Script.js"></script>
   <!-- pre loader js  -->
   <script>
     var loader = document.getElementById("preloader");
@@ -227,8 +201,6 @@
       loader.style.display = "none";
     })
   </script>
-  <script src="script.js"></script>
-
 </body>
 
 </html>
